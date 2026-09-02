@@ -1,0 +1,13 @@
+# Minecraft Automation Coordinates
+
+## Relative Movements (for opening containers)
+# Mouse movement from center (anvil) to target
+to_left_chest = 0,0
+to_right_chest = 0,0
+
+## UI Coordinates (for clicking interface elements)
+# Format: name = x,y
+left_chest_slot1 = 991,549  # 左箱子-第一格
+inventory_slot1 = 1496,1044  # 背包-第一格
+anvil_name = 1248,559  # 铁砧-命名框
+anvil_output = 1504,676  # 铁砧-输出槽
